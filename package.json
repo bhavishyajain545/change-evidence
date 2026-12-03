@@ -1,0 +1,25 @@
+{
+  "name": "change-evidence",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Change Evidence: audit-ready change records for Jira, built on Atlassian Forge",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --no-warnings --test \"tests/*.test.js\"",
+    "forge": ".\\node_modules\\node\\bin\\node.exe node_modules/@forge/cli/out/bin/cli.js",
+    "lint": ".\\node_modules\\node\\bin\\node.exe node_modules/@forge/cli/out/bin/cli.js lint"
+  },
+  "devDependencies": {
+    "@forge/cli": "^16.0.0",
+    "esbuild": "^0.28.2",
+    "node": "^24.23.0"
+  },
+  "dependencies": {
+    "@forge/api": "^8.5.1",
+    "@forge/bridge": "^7.4.0",
+    "@forge/kvs": "^2.1.3",
+    "@forge/react": "^12.6.0",
+    "@forge/resolver": "^2.0.2",
+    "react": "^18.3.1"
+  }
+}

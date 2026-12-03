@@ -1,0 +1,11 @@
+node_modules/
+.env
+*.log
+dist/
+demo/.profile/
+demo/raw/
+demo/out/
+demo/audio/
+demo/timeline.json
+demo/stuck-*.png
+__pycache__/

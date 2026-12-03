@@ -1,0 +1,161 @@
+modules:
+  jira:issuePanel:
+    - key: change-evidence-panel
+      resource: panel
+      resolver:
+        function: resolver
+      render: native
+      title: Change Evidence
+      icon: resource:assets;icon.svg
+      viewportSize: large
+
+  jira:projectPage:
+    - key: change-evidence-project
+      resource: dashboard
+      resolver:
+        function: resolver
+      render: native
+      title: Change Evidence
+      icon: resource:assets;icon.svg
+
+  rovo:agent:
+    - key: change-evidence-agent
+      name: Change Evidence Auditor
+      description: Checks whether a change has the evidence an auditor will ask for,
+        and says exactly what is missing.
+      icon: resource:assets;icon.svg
+      prompt: resource:assets;agent-prompt.txt
+      conversationStarters:
+        - Is this change audit-ready?
+        - Which changes in this project were deployed before they were approved?
+        - What is missing before we can release this change?
+        - Which control fails most often in this project?
+      actions:
+        - assess-change
+        - list-project-gaps
+        - list-controls
+        - get-change-policy
+
+  rovo:mcp:
+    - key: change-evidence-mcp
+      name: Change Evidence
+      tools:
+        - assess-change
+        - list-project-gaps
+        - list-controls
+        - get-change-policy
+
+  action:
+    - key: assess-change
+      name: Assess a change
+      function: assessChange
+      actionVerb: GET
+      description: >
+        Checks one Jira change against the project's change policy. Returns each
+        control's result, its evidence and what is missing. Use it to answer
+        whether a change is audit-ready or safe to release.
+      inputs:
+        issueKey:
+          title: Issue key
+          type: string
+          required: true
+          description: The Jira issue key of the change, for example CHG-123.
+    - key: list-project-gaps
+      name: List changes with gaps
+      function: listProjectGaps
+      actionVerb: GET
+      description: >
+        Assesses recently updated changes in a Jira project. Returns readiness
+        percentage, changes deployed before approval, the weakest control, and
+        what each change with gaps is missing.
+      inputs:
+        projectKey:
+          title: Project key
+          type: string
+          required: true
+          description: The Jira project key, for example CHG.
+        days:
+          title: Days to look back
+          type: integer
+          required: false
+          description: How many days of recently updated changes to include, 1 to 366.
+            Defaults to 30.
+    - key: list-controls
+      name: List change controls
+      function: listControls
+      actionVerb: GET
+      description: >
+        Returns the change controls this app checks, the question each answers,
+        and the SOX, ISO 27001 and SOC 2 clauses each maps to.
+      inputs:
+        topic:
+          title: Topic
+          type: string
+          required: false
+          description: Optional. Not used for filtering; the full catalogue is always
+            returned.
+    - key: get-change-policy
+      name: Get change policy
+      function: getPolicy
+      actionVerb: GET
+      description: >
+        Returns a Jira project's change policy: required approvers and
+        reviewers, statuses that count as approval, production environments, and
+        which controls are advisory or off.
+      inputs:
+        projectKey:
+          title: Project key
+          type: string
+          required: true
+          description: The Jira project key, for example CHG.
+
+  webtrigger:
+    - key: ingest-evidence
+      function: ingest
+
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: assessChange
+      handler: actions.assessChange
+    - key: listProjectGaps
+      handler: actions.listProjectGaps
+    - key: listControls
+      handler: actions.listControls
+    - key: getPolicy
+      handler: actions.getPolicy
+    - key: ingest
+      handler: webtrigger.ingest
+
+resources:
+  - key: panel
+    path: src/frontend/panel.jsx
+  - key: dashboard
+    path: src/frontend/dashboard.jsx
+  - key: assets
+    path: assets
+
+permissions:
+  scopes:
+    - read:jira-work
+    - read:jira-user
+    - read:servicedesk-request
+    - storage:app
+    - read:space:confluence
+    - write:page:confluence
+    - read:graph:issue:jira
+    - read:graph:pull-request:external
+    - read:graph:deployment:external
+    - read:graph:user:atlassian
+
+app:
+  id: ari:cloud:ecosystem::app/7319a052-74cd-421d-9466-5aa91e4c3ccf
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  compatibility:
+    jira:
+      required: true
+    confluence:
+      required: false
