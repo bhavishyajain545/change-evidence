@@ -89,6 +89,14 @@ forge, teamwork-graph, rovo, atlassian-mcp, jira, jira-service-management, confl
 
 ## Testing instructions for judges
 
+**Installation link** (Jira, with Confluence optional):
+
+https://developer.atlassian.com/console/install/7319a052-74cd-421d-9466-5aa91e4c3ccf?signature=AYABeCPiNaVPguH0V5G%2BcJqCrJAAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBUiAH28ng%2BifcqlOrrwEasgAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDNv6p41gsm4VSjhtcQIBEIA7%2B3iUZECAhoklodVJ17R1VXDi9eNeey%2F34C6tTVC9Tv0cv7x4856L0ehR27VCwHTqP8U9hrFyxBYgm6YAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgGpbH9SQr9KL%2FjWjU0gC9ObAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQM%2BO3lvI188mUEg4GMAgEQgDuy7pN2GYdgudWlshDh%2BEN9cMBCdBS%2BUCw5oxhvYn3UYpl4zmgwtmzxKWjx2%2BhpcdGvCMCosJio2uSYTgAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEASdIXg2FMBsEpUdGowYl40YAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAydOi5Zaih6elnUx80CARCAOzfKJD1UiCb%2B1vN0vcYS7%2BSkmPpyU2VBUmfX2XQTdR9%2Fntkt8dK5VvtMMTVpiCEaYaFUQkDqJ63UFd4fAgAAAAAMAAAQAAAAAAAAAAAAAAAAAOZpdRlJ4wun1yMSNOwKg%2Fn%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADJJZmg%2B9itzQpOTUIHXwUUgrWCBf%2BLxSNR%2B6CwkDMOy%2FhXgh%2BlDC6lL7mVcHi%2FPZCcIu6xOCoQsX9GFehk6MRo7qI8%3D&product=jira&product=confluence
+
+**Source code:** https://github.com/bhavishyajain545/change-evidence
+
+**Privacy policy:** https://github.com/bhavishyajain545/change-evidence/blob/main/PRIVACY.md
+
 1. Install with the installation link on a site that has Jira (Confluence is optional). The Teamwork Graph scopes need an organization admin to install.
 2. Open any Jira project and choose **Change Evidence** in the project sidebar.
 3. Open the **Samples** tab first. It shows six sample changes assessed by the real controls, with nothing read from or written to your site.
