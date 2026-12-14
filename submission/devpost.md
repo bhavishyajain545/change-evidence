@@ -38,7 +38,7 @@ It shows the result where people already work:
 - **Project page.** Readiness across recent changes, the weakest control, and a red banner for changes that went ahead without valid approval.
 - **Confluence report.** A point-in-time page with the summary, the policy that was applied, the exceptions and the full evidence per change. This is the thing you hand to the auditor.
 - **Rovo agent.** Ask "is this change audit-ready?" and get the same answer, with the steps to fix it.
-- **MCP tools.** The same four read-only checks for external agents through the Atlassian MCP server. Checked with Claude Code as the client: connected to the app's endpoint, signed in, asked whether a change was audit-ready, and got the app's assessment back, the same five gaps and the same timeline the issue panel shows.
+- **MCP tools.** The same four read-only checks for external agents through the Atlassian MCP server. Checked with Claude Code as the client: connected to the app's endpoint, signed in, asked whether a change was audit-ready, and got the app's assessment back, the same five gaps and the same timeline the issue panel shows. An open `SKILL.md` in the repository (`skills/change-evidence/SKILL.md`) tells a third-party agent when and how to call the tools.
 - **Teamwork Graph.** Pull requests and deployments that connected dev tools (GitHub, Bitbucket, GitLab) linked to the work item are read from the Teamwork Graph: who wrote the code, who approved the review, and when it reached which environment. No setup in the project.
 - **Pipeline endpoint.** For tools that do not report to Atlassian, one HTTP step in CI records builds, pull requests and deployments against the issue.
 

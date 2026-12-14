@@ -14,7 +14,7 @@ Change Evidence checks each change against the project's policy as the work happ
 | Project page | Readiness of released changes, results per control, changes deployed before approval, policy editor |
 | Confluence report | Point-in-time page with summary, exceptions and full evidence per change |
 | Rovo agent | "Is this change audit-ready?" answered from the same checks |
-| MCP tools | The same four read-only tools for external agents, through the Atlassian MCP server |
+| MCP tools | The same four read-only tools for external agents, through the Atlassian MCP server; `skills/change-evidence/SKILL.md` tells an agent when and how to call them |
 | Pipeline endpoint | One HTTP step in CI/CD records builds, pull requests and deployments against an issue |
 
 ## Controls
