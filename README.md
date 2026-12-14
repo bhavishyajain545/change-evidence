@@ -66,7 +66,7 @@ curl -X POST "$CHANGE_EVIDENCE_URL" \
 
 ## Status
 
-Deployed to the Forge development environment and installed on a Jira + Confluence demo site. 157 unit tests pass.
+Deployed to the Forge production environment and installed on a Jira + Confluence demo site. 157 unit tests pass (`npm test`).
 
 Checked by hand on the live site:
 
@@ -84,6 +84,6 @@ Checked on 3 Dec 2026 in the production environment: the issue panel and dashboa
 
 Known gaps:
 
-- Pull requests and deployments linked by connected dev tools are read from the Teamwork Graph (written and unit-tested against the live schema; not yet seen returning data, because the demo site has no dev tool connected). Builds are not read from the graph: they come through the pipeline endpoint or the panel form. Changes with no pipeline use the workflow's implementation step as the record of when the change was made.
+- Pull requests and deployments linked by connected dev tools are read from the Teamwork Graph (seen returning data from a connected GitHub repository on 3 Dec 2026). When the graph answers with an error, the panel says the evidence could not be read and does not pass the change. Builds are not read from the graph: they come through the pipeline endpoint or the panel form. Changes with no pipeline use the workflow's implementation step as the record of when the change was made.
 - The dashboard assesses the 25 most recently updated issues in the window.
 - The issue panel can take several seconds to load on issues with many fields.

@@ -2,7 +2,9 @@
 
 Category: **Apps for Specialized Industries** (regulated teams: finance, healthcare, anything audited under SOX, ISO 27001 or SOC 2)
 
-Bonus prizes entered: **Best apps with Teamwork Graph integration**, **Best Agents (Rovo)**, **Best app with Atlassian MCP**
+Bonus prize entered: **Best app with Atlassian MCP** (the Devpost form takes one bonus prize per project). Submitted on 3 Dec 2026: https://devpost.com/software/change-evidence-q7s12h
+
+**Video:** https://youtu.be/3v1hERUqPAk
 
 ---
 
