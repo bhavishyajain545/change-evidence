@@ -2,7 +2,7 @@
 
 Devpost entry: https://devpost.com/software/change-evidence-q7s12h. It can be edited until **22 Dec 2026, 12:00 pm Pacific**; after that the rules allow no changes to the submission.
 
-How it will be judged (official rules, section 6): Stage One is pass/fail on fitting the theme and using the required APIs. Stage Two scores five equally weighted criteria: Technological Implementation, Design, Potential Impact, Innovation/Idea, Presentation. The bonus prize entered is **Best app with Atlassian MCP**: "a Forge app that exposes tools via the Atlassian MCP server using the rovo:mcp module. These can also be combined with open-source skill.md files which users can add to their third party agents."
+How it will be judged (official rules, section 6): Stage One is pass/fail on fitting the theme and using the required APIs. Stage Two scores five equally weighted criteria: Technological Implementation, Design, Potential Impact, Innovation/Idea, Presentation. The bonus prize entered is **Best app with Atlassian MCP**: for a Forge app that exposes tools through the Atlassian MCP server with the `rovo:mcp` module; the rules add that such tools "can also be combined with open-source skill.md files".
 
 ## Checked and correct
 
